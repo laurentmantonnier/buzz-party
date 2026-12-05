@@ -2,6 +2,13 @@
 
 Compteur de points pour quizz avec buzzers : saisie sur smartphone, affichage sur iPad / Mac.
 
+> **Note pour celles et ceux qui souhaitent utiliser ce dépôt avec des buzzers**
+>
+> Cette application ne communique avec **aucun buzzer** (ni Bluetooth, ni radio, ni USB) : c'est un simple compteur de points.
+> Elle est pensée pour être utilisée avec des buzzers autonomes de type **Retekess TM** (ou équivalents), qui signalent eux-mêmes qui a buzzé en premier, mais **sans y être connectée**.
+> C'est donc l'animateur qui relève l'ordre indiqué par les buzzers et le saisit à la main sur son smartphone (voir ci-dessous).
+> Tout buzzer indiquant l'ordre d'arrivée (ou même l'oreille et la main levée) convient de la même façon.
+
 ## Utilisation
 
 1. Sur l'iPad ou le Mac : ouvrir la page → **Ouvrir l'affichage**. Un code à 4 caractères et un QR code apparaissent.
